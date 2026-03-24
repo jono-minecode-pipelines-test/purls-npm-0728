@@ -1,0 +1,56 @@
+{
+    "name": "0.0.168",
+    "version": "0.0.170",
+    "description": "Plugin For Fingerprint",
+    "cordova": {
+        "id": "com.futronictech",
+        "platforms": [
+            "android"
+        ]
+    },
+    "keywords": [
+        "ecosystem:cordova",
+        "cordova-android"
+    ],
+    "author": {
+        "name": "Luminov"
+    },
+    "license": "Luminov",
+    "engines": [
+        {
+            "name": "cordova",
+            "version": ">=3.4.0"
+        }
+    ],
+    "_id": "0.0.168@0.0.170",
+    "scripts": {},
+    "_shasum": "578e6bc4b46f4a3f3aa5d99d3df44b6bce19b487",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "7.3.0",
+    "_npmUser": {
+        "name": "ramadhyanto",
+        "email": "muhammad.renaldi@luminov.com"
+    },
+    "dist": {
+        "shasum": "578e6bc4b46f4a3f3aa5d99d3df44b6bce19b487",
+        "tarball": "https://registry.npmjs.org/0.0.168/-/0.0.168-0.0.170.tgz",
+        "integrity": "sha512-cd4gEiSUSvpMJxac1ibIh/WfdWwKtRS1U1dfBEsqmX1MenXsjrBKIBGnmESHX2w3ea8tsGPGr2NTHtocTe36MQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHe0Wt/rqjF5VkofftppZYspFsSxKNtbPe8K7A58q79zAiAGVFjpOiagnAlToU83uUAGf2qRXw0NV+BI696ZPihc9Q=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "ramadhyanto",
+            "email": "muhammad.renaldi@luminov.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-18-east.internal.npmjs.com",
+        "tmp": "tmp/0.0.168-0.0.170.tgz_1488861151126_0.30655338848009706"
+    }
+}

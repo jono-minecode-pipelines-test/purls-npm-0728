@@ -1,0 +1,53 @@
+{
+    "name": "-hes-plugion",
+    "version": "0.0.1",
+    "description": "hello world",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/MikeeI/npm_hello_world_d6591a1.git"
+    },
+    "author": "",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/MikeeI/npm_hello_world_d6591a1/issues"
+    },
+    "homepage": "https://github.com/MikeeI/npm_hello_world_d6591a1#readme",
+    "gitHead": "a3017b385e787e2603effe6b1335c4d0356bd208",
+    "_id": "-hes-plugion@0.0.1",
+    "_nodeVersion": "16.3.0",
+    "_npmVersion": "7.15.1",
+    "dist": {
+        "integrity": "sha512-70nf+s6qbzY44ppIBgebknRxglt0jPAhswOcyq0zhnZLbnmYDaHdx/NMizD5MBpg/UbxENKakW7LkN3HgfZ/rw==",
+        "shasum": "ee73c6ea86d7b65ccf22b12b1621d3ea47449bce",
+        "tarball": "https://registry.npmjs.org/-hes-plugion/-/-hes-plugion-0.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 597,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhCVFWCRA9TVsSAnZWagAAYnAP/2nfKnv71OZsxk9HQytA\nYzT6je59zWxkK96tzoZGx6TFTvXOxcjBfI5tzHz3XWtU3wE4umKhHmxuZiMv\n87BjIkG6P9R5en/ET8SFbK0azSTfAxEbH104qeWix/b09dYpUHHRYQvRLBS+\nB39Wp3i4tHWq+u5OwzSzwK0KGbHQogKAJQIL0gUPpLOm3qPuOdYrlrOViVCV\nt0+8zSq8K1AepJhaTcACqv5LL48aa35PAKHk0pq2prOcizFVbmAcjJU3IYIe\nW9R/21wU4tV89XEo9UG2fJB6SCwpSKFTLj+a5VuHvc1tzgZzvqW2oMtmPO4k\nH+C4Tf/13swjfisB/fWAbKZ7eO0Mq3BcqBCQxkerCFw3MDJL5NMxT87cNheI\nPzIrVD44q0g6vTn7P9lD6VML+Chzl5Xeu0/OxvFOXXhIJP5EJx7sxxbaiJMw\ncM9yKQ5MGNpO174qvx/8dZXe8qF4o4cyFuKsC8CEFfJbpfSsJYg55/DUW2Og\ntWSomg5+1Eq/0OPpgxjsYhU0GMFmmXl8ZTJPwuz4w/hucp/sZP0D94tIvqOJ\nUoxBoqfTUcDvmShxDJ2Vo6/PZaLs6V3ghZSllSKBZqtyLVbLTDabIiKgaIX2\nlJkzC/BC76ubXuwl3OM7MbpvE/pxXE7hFU7SVQgtOhmJ98zG0ot2ckeeJt9O\nk5iA\r\n=DFUj\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCDGwVerszaTqK2+gQhlvHPx29djfG2kailxvZreBGuQAIgLmP3Xdy7Nij2dvZY/RA7dxIo7iKwqr4sqT74C63Y71c="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "npm_username_npm",
+        "email": "platinum2589@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "npm_username_npm",
+            "email": "platinum2589@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-hes-plugion_0.0.1_1628000598102_0.7870458829338633"
+    },
+    "_hasShrinkwrap": false
+}
